@@ -1,7 +1,7 @@
 <FreeVFR>
     <Alpha>
-        <Open>false</Open>
-        <Message>L'application est en phase alpha. Les ouvertures et fermetures sont subject à des changements inopinés.</Message>
+        <Open>true</Open>
+        <Message>Bienvenue sur la version alpha de FreeVFR !<br/><br/>L'ouverture temporaire de l'application n'a pas encore de date définie. Veuillez revenir plus tard<br/><br/> - Machtain</Message>
     </Alpha>
     <Georef cycle="2612" crc32="D98B81AF" xml="https://raw.githubusercontent.com/Machtain/freevfr-data/refs/heads/main/vac_georef.xml" />
     <Airacs>
