@@ -1,8 +1,11 @@
 <FreeVFR>
-    <Alpha>
-        <Open>true</Open>
+    <Portal>
+        <Title>FreeVFR</Title>
+        <Subtitle>Version Alpha</Subtitle>
+        <Status>true</Status>
         <Message>Bienvenue sur la version alpha de FreeVFR !<br/><br/>L'ouverture temporaire de l'application n'a pas encore de date définie. Veuillez revenir plus tard<br/><br/> - Machtain</Message>
-    </Alpha>
+        <Warning>FreeVFR peut se fermer ou dysfonctionner à tout moment. Ne l'utilisez jamais comme référence principale en vol.</Warning>
+    </Portal>
     <Georef cycle="2612" crc32="D98B81AF" xml="https://raw.githubusercontent.com/Machtain/freevfr-data/refs/heads/main/vac_georef.xml" />
     <Airacs>
         <Airac cycle="2613" status="active" crc32="1A248942" aixm="https://raw.githubusercontent.com/Machtain/freevfr-data/refs/heads/main/airacs/aixm_2613.xml"/>
