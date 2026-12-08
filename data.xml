@@ -2,7 +2,7 @@
     <Portal>
         <Title>FreeVFR</Title>
         <Subtitle>Version Alpha</Subtitle>
-        <Status>true</Status>
+        <Status>open</Status>
         <Message>Bienvenue sur la version alpha de FreeVFR !<br/><br/>L'ouverture temporaire de l'application n'a pas encore de date définie. Veuillez revenir plus tard<br/><br/> - Machtain</Message>
         <Warning>FreeVFR peut se fermer ou dysfonctionner à tout moment. Ne l'utilisez jamais comme référence principale en vol.</Warning>
     </Portal>
