@@ -6,7 +6,7 @@
         <Message>Bienvenue sur la version alpha de FreeVFR !<br/><br/>N'hésitez pas à reporter tout bug ou toute suggestion via le bouton tout en bas du menu principal. Bonne découverte !<br/><br/> - Machtain</Message>
         <Warning>FreeVFR peut se fermer ou dysfonctionner à tout moment. Ne l'utilisez jamais comme référence principale en vol.</Warning>
     </Portal>
-    <Georef cycle="2612" crc32="D98B81AF" xml="https://raw.githubusercontent.com/Machtain/freevfr-data/refs/heads/main/vac_georef.xml" />
+    <Georef cycle="2612" crc32="64A950CA" xml="https://raw.githubusercontent.com/Machtain/freevfr-data/refs/heads/main/vac_georef.xml" />
     <Airacs>
         <Airac cycle="2613" status="active" crc32="1A248942" aixm="https://raw.githubusercontent.com/Machtain/freevfr-data/refs/heads/main/airacs/aixm_2613.xml"/>
         <Airac cycle="2612" status="active" crc32="8BE1DC61" aixm="https://raw.githubusercontent.com/Machtain/freevfr-data/refs/heads/main/airacs/aixm_2612.xml"/>
