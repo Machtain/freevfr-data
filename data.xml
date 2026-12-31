@@ -7,9 +7,26 @@
         <Warning>FreeVFR peut se fermer ou dysfonctionner à tout moment. Ne l'utilisez jamais comme référence principale en vol.</Warning>
     </Portal>
     <Airacs>
+        <Bases>
+            <Base source="SIA" icao="LF[A-Z]{2}|LF[0-9]{3}|LNMC" url="https://www.sia.aviation-civile.gouv.fr/media/dvd/eAIP_{date:dd_MMM_yyyy}/Atlas-VAC/PDF_AIPparSSection/">
+                <Pdf id="SIA" type="aeroplane" path="VAC/AD/AD-2.{icao}.pdf"/>
+                <Pdf id="SIA-H" type="helicopter" path="VACH/AD/AD-3.{icao}.pdf"/>
+                <!-- Hélistation de Saint-Cyr : sa VAC H est publiée sous le code de l'aérodrome, LFPZ -->
+                <Pdf id="SIA-H" icao="LF411" type="helicopter" path="VACH/AD/AD-3.LFPZ.pdf"/>
+            </Base>
+            <Base source="DIRCAM" icao="LF[A-Z]{2}" url="https://raw.githubusercontent.com/Machtain/freevfr-data/refs/heads/main/airacs/{airac}/dircam/">
+                <Pdf id="DIRCAM" type="aeroplane" path="avue/{icao}.pdf"/>
+                <Pdf id="DIRCAM-H" type="helicopter" path="avueh/{icao}.pdf"/>
+                <!-- Pas de terrain dans l'AIXM : île du Levant, Toulon Milhaud, Toulon Sainte-Anne
+                <Pdf type="helicopter" icao="ZZZZ" path="avueh/avueh_iledulevant_zzzz.pdf"/>
+                <Pdf type="helicopter" icao="ZZZZ" path="avueh/avueh_toulon_milhaud_zzzz.pdf"/>
+                <Pdf type="helicopter" icao="HTSA" path="avueh/avueh_toulon_stanne_htsa.pdf"/>
+                -->
+            </Base>
+        </Bases>
         <Airac cycle="2613" status="active">
             <AIXM crc32="1A248942" src="https://raw.githubusercontent.com/Machtain/freevfr-data/refs/heads/main/airacs/2613/aixm_2613.xml"/>
-            <Georef crc32="031A5DA6" src="https://raw.githubusercontent.com/Machtain/freevfr-data/refs/heads/main/airacs/2613/georef_2613.xml"/>
+            <Georef crc32="7198C514" src="https://raw.githubusercontent.com/Machtain/freevfr-data/refs/heads/main/airacs/2613/georef_2613.xml"/>
         </Airac>
         <Airac cycle="2612" status="active">
             <AIXM crc32="8BE1DC61" src="https://raw.githubusercontent.com/Machtain/freevfr-data/refs/heads/main/airacs/2612/aixm_2612.xml"/>
