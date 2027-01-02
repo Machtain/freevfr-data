@@ -14,55 +14,47 @@
                 <!-- Hélistation de Saint-Cyr : sa VAC H est publiée sous le code de l'aérodrome, LFPZ -->
                 <Pdf id="SIA-H" icao="LF411" type="helicopter" path="VACH/AD/AD-3.LFPZ.pdf"/>
             </Base>
-            <Base source="DIRCAM" icao="LF[A-Z]{2}" url="https://raw.githubusercontent.com/Machtain/freevfr-data/refs/heads/main/airacs/{airac}/dircam/">
+            <Base source="DIRCAM" icao="LF[A-Z]{2}|LF377" url="https://raw.githubusercontent.com/Machtain/freevfr-data/refs/heads/main/airacs/{airac}/dircam/">
                 <Pdf id="DIRCAM" type="aeroplane" path="avue/{icao}.pdf"/>
                 <Pdf id="DIRCAM-H" type="helicopter" path="avueh/{icao}.pdf"/>
-                <!-- Pas de terrain dans l'AIXM : île du Levant, Toulon Milhaud, Toulon Sainte-Anne
+                <!-- Hôpital militaire Sainte-Anne (Toulon) : sa VAC H est publiée sous le code HTSA, LF377 dans l'AIXM -->
+                <Pdf id="DIRCAM-H" icao="LF377" type="helicopter" path="avueh/avueh_toulon_stanne_htsa.pdf"/>
+                <!-- Pas de terrain dans l'AIXM : île du Levant, Toulon Milhaud
                 <Pdf type="helicopter" icao="ZZZZ" path="avueh/avueh_iledulevant_zzzz.pdf"/>
                 <Pdf type="helicopter" icao="ZZZZ" path="avueh/avueh_toulon_milhaud_zzzz.pdf"/>
-                <Pdf type="helicopter" icao="HTSA" path="avueh/avueh_toulon_stanne_htsa.pdf"/>
                 -->
             </Base>
         </Bases>
         <Airac cycle="2613" status="active">
             <AIXM crc32="1A248942" src="https://raw.githubusercontent.com/Machtain/freevfr-data/refs/heads/main/airacs/2613/aixm_2613.xml"/>
-            <Georef crc32="7198C514" src="https://raw.githubusercontent.com/Machtain/freevfr-data/refs/heads/main/airacs/2613/georef_2613.xml"/>
+            <Georef crc32="67697228" src="https://raw.githubusercontent.com/Machtain/freevfr-data/refs/heads/main/airacs/2613/georef_2613.xml"/>
         </Airac>
         <Airac cycle="2612" status="active">
             <AIXM crc32="8BE1DC61" src="https://raw.githubusercontent.com/Machtain/freevfr-data/refs/heads/main/airacs/2612/aixm_2612.xml"/>
-            <Georef crc32="1D1731AB" src="https://raw.githubusercontent.com/Machtain/freevfr-data/refs/heads/main/airacs/2612/georef_2612.xml"/>
         </Airac>
         <Airac cycle="2611" status="active">
             <AIXM crc32="888E82B2" src="https://raw.githubusercontent.com/Machtain/freevfr-data/refs/heads/main/airacs/2611/aixm_2611.xml"/>
-            <Georef crc32="8149A4C1" src="https://raw.githubusercontent.com/Machtain/freevfr-data/refs/heads/main/airacs/2611/georef_2611.xml"/>
         </Airac>
         <Airac cycle="2610" status="active">
             <AIXM crc32="DB9A02B6" src="https://raw.githubusercontent.com/Machtain/freevfr-data/refs/heads/main/airacs/2610/aixm_2610.xml"/>
-            <Georef crc32="D6DBF147" src="https://raw.githubusercontent.com/Machtain/freevfr-data/refs/heads/main/airacs/2610/georef_2610.xml"/>
         </Airac>
         <Airac cycle="2609" status="active">
             <AIXM crc32="10535808" src="https://raw.githubusercontent.com/Machtain/freevfr-data/refs/heads/main/airacs/2609/aixm_2609.xml"/>
-            <Georef crc32="7B0D9923" src="https://raw.githubusercontent.com/Machtain/freevfr-data/refs/heads/main/airacs/2609/georef_2609.xml"/>
         </Airac>
         <Airac cycle="2608" status="active">
             <AIXM crc32="DE5845FC" src="https://raw.githubusercontent.com/Machtain/freevfr-data/refs/heads/main/airacs/2608/aixm_2608.xml"/>
-            <Georef crc32="1FE702A6" src="https://raw.githubusercontent.com/Machtain/freevfr-data/refs/heads/main/airacs/2608/georef_2608.xml"/>
         </Airac>
         <Airac cycle="2607" status="active">
             <AIXM crc32="B8128067" src="https://raw.githubusercontent.com/Machtain/freevfr-data/refs/heads/main/airacs/2607/aixm_2607.xml"/>
-            <Georef crc32="35BE4F69" src="https://raw.githubusercontent.com/Machtain/freevfr-data/refs/heads/main/airacs/2607/georef_2607.xml"/>
         </Airac>
         <Airac cycle="2606" status="active">
             <AIXM crc32="0D230619" src="https://raw.githubusercontent.com/Machtain/freevfr-data/refs/heads/main/airacs/2606/aixm_2606.xml"/>
-            <Georef crc32="BACEBC9F" src="https://raw.githubusercontent.com/Machtain/freevfr-data/refs/heads/main/airacs/2606/georef_2606.xml"/>
         </Airac>
         <Airac cycle="2605" status="active">
             <AIXM crc32="FE7857C6" src="https://raw.githubusercontent.com/Machtain/freevfr-data/refs/heads/main/airacs/2605/aixm_2605.xml"/>
-            <Georef crc32="AEB9FCBD" src="https://raw.githubusercontent.com/Machtain/freevfr-data/refs/heads/main/airacs/2605/georef_2605.xml"/>
         </Airac>
         <Airac cycle="2604" status="active">
             <AIXM crc32="FABE91B7" src="https://raw.githubusercontent.com/Machtain/freevfr-data/refs/heads/main/airacs/2604/aixm_2604.xml"/>
-            <Georef crc32="1C99F7DC" src="https://raw.githubusercontent.com/Machtain/freevfr-data/refs/heads/main/airacs/2604/georef_2604.xml"/>
         </Airac>
         <Airac cycle="2603" status="inactive" />
         <Airac cycle="2602" status="inactive" />
