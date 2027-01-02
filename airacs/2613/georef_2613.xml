@@ -1427,7 +1427,7 @@
 				<Point x="1181" y="1719.8" lat="43.4581802" lon="-1.5221117" />
 			</Points>
 		</Map>
-		<Map type="APDC" id="1" page="1" comment="ALL PKG">
+		<Map type="APDC" id="1" page="1" comment="ACFT ALL PKG">
 			<Source vac="SIA" page="3" rot="-1.08" x1="180" y1="162" x2="1466" y2="1250" />
 			<Points>
 				<Point x="0.4" y="24.7" lat="43.4743476" lon="-1.5360969" />
@@ -1436,7 +1436,7 @@
 				<Point x="20.9" y="1112.5" lat="43.4690084" lon="-1.5359578" />
 			</Points>
 		</Map>
-		<Map type="APDC" id="1" page="2" comment="PKG ALPHA">
+		<Map type="APDC" id="1" page="2" comment="ACFT PKG ALPHA">
 			<Source vac="SIA" page="3" rot="-1.19" x1="180" y1="1256" x2="1466" y2="1946" />
 			<Points>
 				<Point x="0.5" y="26.9" lat="43.4708930" lon="-1.5359529" />
@@ -1445,7 +1445,7 @@
 				<Point x="14.8" y="716.8" lat="43.4694437" lon="-1.5359116" />
 			</Points>
 		</Map>
-		<Map type="APDC" id="1" page="3" comment="PKG KILO">
+		<Map type="APDC" id="1" page="3" comment="ACFT PKG KILO">
 			<Source vac="SIA" page="3" rot="-61.04" x1="1543" y1="264" x2="2773" y2="1829" />
 			<Points>
 				<Point x="0.1" y="1076.2" lat="43.4654576" lon="-1.5337904" />
@@ -1454,7 +1454,7 @@
 				<Point x="1369.4" y="1834" lat="43.4643845" lon="-1.5311192" />
 			</Points>
 		</Map>
-		<Map type="APDC" id="2" page="1" comment="PKG KILO">
+		<Map type="APDC" id="2" page="1" comment="HEL ALL PKG">
 			<Source vac="SIA-H" page="3" rot="-1.08" x1="180" y1="162" x2="1462" y2="1349" corners="44,0,0,0" />
 			<Points>
 				<Point x="0.4" y="24.2" lat="43.4748425" lon="-1.5360786" />
@@ -1463,7 +1463,7 @@
 				<Point x="22.8" y="1211" lat="43.4690174" lon="-1.5359268" />
 			</Points>
 		</Map>
-		<Map type="APDC" id="2" page="2" comment="PKG ALPHA">
+		<Map type="APDC" id="2" page="2" comment="HEL PKG ALPHA">
 			<Source vac="SIA-H" page="3" rot="-1.19" x1="180" y1="1356" x2="1462" y2="1940" corners="0,0,0,45" />
 			<Points>
 				<Point x="0.1" y="26.9" lat="43.4707480" lon="-1.5359773" />
@@ -1472,7 +1472,7 @@
 				<Point x="12.2" y="610.7" lat="43.4695213" lon="-1.5359423" />
 			</Points>
 		</Map>
-		<Map type="APDC" id="2" page="3" comment="PKG KILO">
+		<Map type="APDC" id="2" page="3" comment="HEL PKG KILO">
 			<Source vac="SIA-H" page="3" rot="-61.04" x1="1534" y1="263" x2="2763" y2="1828" />
 			<Points>
 				<Point x="0.3" y="1075.8" lat="43.4654587" lon="-1.5337891" />
@@ -4747,7 +4747,7 @@
 				<Point x="17" y="1384.5" lat="43.3660169" lon="6.3674622" />
 			</Points>
 		</Map>
-		<Map type="GMC" id="1" page="1" comment="CONFIG RWY 31">
+		<Map type="GMC" id="1" page="1" comment="TWY &amp; PKG">
 			<Source vac="SIA" page="3" rot="2.89" x1="179" y1="165" x2="1396" y2="1424" />
 			<Points>
 				<Point x="63.5" y="0.1" lat="43.3895191" lon="6.3752913" />
@@ -4765,15 +4765,6 @@
 				<Point x="0.4" y="516.5" lat="43.3787813" lon="6.3766810" />
 			</Points>
 		</Map>
-		<Map type="GMC" id="2" page="1" comment="CONFIG RWY 13">
-			<Source vac="SIA" page="3" rot="2.89" x1="179" y1="165" x2="1396" y2="1424" />
-			<Points>
-				<Point x="63.5" y="0.1" lat="43.3895191" lon="6.3752913" />
-				<Point x="1279" y="61.5" lat="43.3887790" lon="6.3954851" />
-				<Point x="1215.5" y="1318.9" lat="43.3735965" lon="6.3944317" />
-				<Point x="0" y="1257.5" lat="43.3743366" lon="6.3742378" />
-			</Points>
-		</Map>
 		<Map type="GMC" id="2" page="2" comment="CONFIG RWY 13">
 			<Source vac="SIA" page="3" rot="2.89" x1="792" y1="1431" x2="1396" y2="1949" />
 			<Points>
@@ -4783,7 +4774,7 @@
 				<Point x="0.3" y="517.4" lat="43.3787333" lon="6.3766786" />
 			</Points>
 		</Map>
-		<Map type="GMC" id="3" page="1" comment="DIRCAM CONFIG RWY 31">
+		<Map type="GMC" id="3" page="1" comment="DIRCAM TWY &amp; PKG">
 			<Source vac="DIRCAM" page="3" rot="2.89" x1="180" y1="165" x2="1403" y2="1430" />
 			<Points>
 				<Point x="64.2" y="0.5" lat="43.3895150" lon="6.3752933" />
@@ -4799,15 +4790,6 @@
 				<Point x="633.6" y="30.5" lat="43.3895133" lon="6.3958431" />
 				<Point x="607.6" y="548.9" lat="43.3781169" lon="6.3950557" />
 				<Point x="0.4" y="518.5" lat="43.3787872" lon="6.3766855" />
-			</Points>
-		</Map>
-		<Map type="GMC" id="4" page="1" comment="DIRCAM CONFIG RWY 13">
-			<Source vac="DIRCAM" page="3" rot="2.89" x1="180" y1="165" x2="1403" y2="1430" />
-			<Points>
-				<Point x="64.2" y="0.5" lat="43.3895150" lon="6.3752933" />
-				<Point x="1285.6" y="62.1" lat="43.3887749" lon="6.3954893" />
-				<Point x="1221.8" y="1325.5" lat="43.3735932" lon="6.3944358" />
-				<Point x="0.4" y="1263.9" lat="43.3743334" lon="6.3742399" />
 			</Points>
 		</Map>
 		<Map type="GMC" id="4" page="2" comment="DIRCAM CONFIG RWY 13">

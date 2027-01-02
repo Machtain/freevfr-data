@@ -27,7 +27,7 @@
         </Bases>
         <Airac cycle="2613" status="active">
             <AIXM crc32="1A248942" src="https://raw.githubusercontent.com/Machtain/freevfr-data/refs/heads/main/airacs/2613/aixm_2613.xml"/>
-            <Georef crc32="67697228" src="https://raw.githubusercontent.com/Machtain/freevfr-data/refs/heads/main/airacs/2613/georef_2613.xml"/>
+            <Georef crc32="64B6E22D" src="https://raw.githubusercontent.com/Machtain/freevfr-data/refs/heads/main/airacs/2613/georef_2613.xml"/>
         </Airac>
         <Airac cycle="2612" status="active">
             <AIXM crc32="8BE1DC61" src="https://raw.githubusercontent.com/Machtain/freevfr-data/refs/heads/main/airacs/2612/aixm_2612.xml"/>
